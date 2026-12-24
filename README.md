@@ -18,7 +18,7 @@ Unofficial fan game, not affiliated with or endorsed by Channel 4 or ITV Studios
 
 - **Letters rounds:** Nine letters, three to five of them vowels, dealt from piles weighted like the show's. A point a letter, and 18 for a nine-letter word.
 - **Numbers rounds:** None to four large numbers and a target from 101 to 999. Each step uses two numbers and one sign, and the answer goes back on the board. 10 points for spot on, 7 within five, 5 within ten.
-- **The conundrum:** A nine-letter anagram to finish. The first to buzz answers, for 10 points. A tie at the top goes to a sudden-death conundrum.
+- **The conundrum:** A nine-letter anagram to finish. The first to buzz answers for 10 points, with the letters covered while they do. A tie at the top goes to sudden death, up to three conundrums.
 - **99,258 British words:** The phone app's own dictionary, with four settings from Comprehensive to Junior, so it works for the whole family.
 
 ### Made for a room full of people
