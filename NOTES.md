@@ -1,8 +1,6 @@
-Countdown TV 1.0.2: steadier phones, and games that wait for you.
+Countdown TV 1.0.3: phones stay awake during a game.
 
-- **Lost phones are noticed quickly.** If a phone drops off the Wi-Fi, the TV and the phone both know within about eight seconds, and it keeps trying until it's back in its seat.
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the clock stops and the round waits until you carry on.
-- **The TV knows you again.** If its address changes, your phone asks whether you've played before and gives you back your seat, scores and records.
+- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
 
 Everything saved on the TV stays when you update.
 
