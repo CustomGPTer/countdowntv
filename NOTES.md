@@ -1,9 +1,7 @@
-Countdown TV 1.0.3: phones stay awake during a game.
+Countdown TV 1.0.4: put right for TVs set to languages like Arabic and Hebrew.
 
-- **Phones stay awake.** A phone's screen used to turn off in the middle of a game if you didn't touch it. It now stays on while you're in the game, and goes to sleep as usual once the TV is off.
+- On a TV set to Arabic, Hebrew or another language that's written from the right, the pages came out back to front. They now stay the right way round.
 
 Everything saved on the TV stays when you update.
 
-Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
-
-Details and downloads: https://torusapps.com/countdowntv/
+More: https://torusapps.com/countdowntv/
